@@ -1,0 +1,73 @@
+AE Motion Recipe Book
+
+#01 Float
+#02 Wiggle
+#03 Swing
+#04 Bob
+#05 Vibration
+#06 Decay Shake
+#07 Loop Cycle
+#08 Ping Pong
+#09 Loop In & Out
+#10 Infinite Spin
+#11 Scale Pulse
+#12 Opacity Blink
+#13 Bounce
+#14 Elastic Pop-in
+#15 Squash & Stretch
+#16 Overshoot
+#17 Inertia
+#18 Damped Oscillation
+#19 Layer Follow
+#20 Delay Follow
+#21 Trail
+#22 Auto Chain
+#23 Null Tracking
+#24 Chain Motion
+#25 Random Position
+#26 Random Rotation
+#27 Random Scale
+#28 Random Opacity
+#29 Seed Random
+#30 Random Delay
+#31 Ease Speed Ramp
+#32 Time Remap Loop
+#33 Partial Slow-mo
+#34 Frame Hold
+#35 Time Delay
+#36 Auto Loop Start
+#37 Number Increase
+#38 Counter
+#39 D-Day Counter
+#40 Timecode
+#41 Random Word Cycle
+#42 Typing
+#43 Audio Scale
+#44 Audio Rotation
+#45 Audio Wiggle
+#46 Spectrum Link
+#47 Beat Pulse
+#48 Audio Delay
+#49 Clamp
+#50 Slider Control
+#51 Checkbox Control
+#52 Angle Control
+#53 PosterizeTime
+#54 Value At Time
+#55 Camera Shake
+#56 Handheld Feel
+#57 Auto Parallax
+#58 Spring Follow
+#59 Typing Cursor
+#60 Auto Blink
+#61 Loading Spinner
+#62 Button Hover
+#63 Scroll Animation
+#64 Reels Word Pop
+#65 Subtitle Slide-up
+#66 Kinetic Typo Basic
+#67 Logo Reveal
+#68 Card Slide-in
+#69 Button Press
+#70 치트시트
+#71 조합 프리셋
