@@ -8,7 +8,11 @@ const staticFiles = ['index.html', 'styles.css'];
 const data = JSON.parse(await readFile(resolve(root, 'content/recipes/recipes.json'), 'utf8'));
 
 const esc = (value = '') => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-const slug = (recipe) => `${recipe.number}-${recipe.title.toLowerCase().replace(/[^a-z0-9가-힣]+/g, '-').replace(/^-|-$/g, '')}`;
+const asciiSlugOverrides = new Map([['70', 'cheat-sheet'], ['71', 'combination-preset']]);
+const slug = (recipe) => {
+  const base = asciiSlugOverrides.get(recipe.number) ?? recipe.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return `${recipe.number}-${base || recipe.id}`;
+};
 const renderInlineMarkdown = (value = '') => esc(value).replace(/`([^`]+)`/g, '<code>$1</code>');
 const isTableDivider = (line) => /^\|?\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(line);
 const splitTableRow = (line) => line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((cell) => cell.trim());
