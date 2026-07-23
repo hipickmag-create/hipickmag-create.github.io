@@ -6,10 +6,14 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "validate:content": "node scripts/validate-content.mjs",
     "check:links": "node scripts/check-links.mjs dist",
     "verify:pages": "node scripts/verify-pages.mjs",
     "check:http": "node scripts/check-http-status.mjs dist",
-    "verify:final": "npm run build && npm run verify:pages && npm run check:links && npm run check:http"
+    "verify:final": "npm run build && npm run validate:content && npm run verify:pages && npm run check:links && npm run check:http && npm run check:search && npm run check:productivity && npm run check:recipe-experience",
+    "check:search": "node scripts/check-search.mjs",
+    "check:productivity": "node scripts/check-productivity.mjs",
+    "check:recipe-experience": "node scripts/check-recipe-experience.mjs"
   },
   "devDependencies": {}
 }
